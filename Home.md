@@ -2,13 +2,13 @@ Welcome to the Gastronomicon wiki!
 
 ## Gameplay Pages
 
-- [Gathering Resources](ResourceGathering)
+- [Gathering Resources](Resource_Gathering)
 - [Crafting](Crafting)
 
 ## API Documentation
 
-- [Setup](APISetup)
-- [Adding Custom Food](CustomFood)
+- [Setup](API_Setup)
+- [Adding Custom Food](Custom_Food)
 - [Recipe API](Recipes)
 - [Custom Events](Events)
 
