@@ -32,4 +32,4 @@ Replace `VERSION` with the necessary version. The API changelog below will be up
 
 ## Up next
 
-- [Adding Custom Food](Custom_Food)
+- [Adding Custom Food](Custom Food)
