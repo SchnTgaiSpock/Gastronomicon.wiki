@@ -7,6 +7,7 @@ Welcome to the Gastronomicon wiki!
 
 ## API Documentation
 
+- [Setup](APISetup.md)
 - [Adding Custom Food](CustomFood.md)
 - [Recipe API](Recipes.md)
 - [Custom Events](Events.md)
