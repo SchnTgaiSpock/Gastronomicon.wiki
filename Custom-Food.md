@@ -47,7 +47,7 @@ The `GastroFood` has a builder, `GastroFoodBuilder` which mostly has the same me
 
 | Method | Description | Notes / Requirements |
 |:--|:--|:--|
-| `research(Research research)` | Sets the required research of this recipe. Set to null for no research | Defaults to `GastroResearch.`**`FOOD`** |
+| `research(Research research)` | Sets the required research of this recipe. Set to null for no research | Defaults to **`GastroResearch.FOOD`** |
 | `item(`**`FoodItemStack`** `itemStack)` | Sets the itemstack | Must be set when building / registering |
 | `build()` | Returns an initialized **`GastroFood`** | - |
 
