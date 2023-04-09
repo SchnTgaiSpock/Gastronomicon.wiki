@@ -6,6 +6,6 @@ There are two main types of components, the `SingleRecipeComponent`, which repre
 
 There is also a third component, found at `RecipeComponent.EMPTY`, which represents null/air.
 
-## Allternate Recipes
+## Alternate Recipes
 
 Most of the time, addons do not have to manually craft and register recipes. However if an alternate recipe is desired (e.g., **Dough**, **Oatmeal**), it must be registered directly using `RecipeRegister#registerRecipe(GastroRecipe... recipes)`. For now, this is the only way to have shapeless recipes with "tags."
