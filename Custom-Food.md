@@ -35,7 +35,7 @@ Full documentation:
 | `container(RecipeComponent<?> container)` | Same as above | '' |
 | `tools(ItemStack... items)` | Sets the tools of the recipe | Defaults to none if unset |
 | `amount(int amount)` | Sets the amount crafted by the recipe | Defaults to 1 if unset |
-| `temperature(Temperature temperature)` | Sets the temperature of the recipe | **This should only be set on `Multi-Stove` recipes.** Defaults to `Temperature.MEDIUM` if unset |
+| `temperature(Temperature temperature)` | Sets the temperature of the recipe | **This should only be set on `GastroRecipeType.MULTI_STOVE` recipes.** Defaults to `Temperature.MEDIUM` if unset |
 | `build()` | Returns an initialized `SimpleGastroFood` | - |
 | `register(SlimefunAddon addon)` | Builds the `SimpleGastroFood` and registers it using the given addon | - |
 
