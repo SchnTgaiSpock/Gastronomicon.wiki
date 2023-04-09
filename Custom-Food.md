@@ -19,6 +19,8 @@ new SimpleGastroFoodBuilder()
     .register(Gastronomicon.getInstance());
 ```
 
+You should replace `Gastronomicon.getInstance()` with your own plugin instance.
+
 Full documentation:
 
 | Method | Description | Notes / Requirements |
