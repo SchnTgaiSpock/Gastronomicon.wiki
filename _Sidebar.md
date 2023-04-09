@@ -1,10 +1,10 @@
 ## Gameplay
 
-- [Gathering Resources](https://github.com/SchnTgaiSpock/Gastronomicon/wiki/Resource Gathering)
-- [Crafting](https://github.com/SchnTgaiSpock/Gastronomicon/wiki/Crafting)
+- [Gathering Resources](Resource-Gathering)
+- [Crafting](Crafting)
 
 ## API / Integration
 
-- [Adding Custom Food](https://github.com/SchnTgaiSpock/Gastronomicon/wiki/Custom Food)
-- [Recipe API](https://github.com/SchnTgaiSpock/Gastronomicon/wiki/Recipes)
-- [Custom Events](https://github.com/SchnTgaiSpock/Gastronomicon/wiki/Events)
+- [Adding Custom Food](Custom-Food)
+- [Recipe API](Recipes)
+- [Custom Events](Events)
