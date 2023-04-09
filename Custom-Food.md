@@ -48,8 +48,9 @@ The `GastroFood` has a builder, `GastroFoodBuilder` which mostly has the same me
 | Method | Description | Notes / Requirements |
 |:--|:--|:--|
 | `research(Research research)` | Sets the required research of this recipe. Set to null for no research | Defaults to **`GastroResearch.FOOD`** |
-| `item(`**`FoodItemStack`** `itemStack)` | Sets the itemstack | Must be set when building / registering |
+| **`item(FoodItemStack itemStack)`** | Sets the **`FoodItemStack`** used as a base itemstack | Must be set when building / registering |
 | `build()` | Returns an initialized **`GastroFood`** | - |
+| `register(SlimefunAddon addon)` | Builds the **`GastroFood`** and registers it using the given addon | - |
 
 The `FoodItemStack` also has a builder, `FoodItemStackBuilder`, which makes setting hunger and effects easier.
 
@@ -89,7 +90,7 @@ A `FoodEffect` is composed of a callback function (to be called when the player 
 
 | Method | Description | Notes / Requirements |
 |:--|:--|:--|
-| `chanceOf(FoodEffect effect, double chance)` | Takes another `FoodEffect` and instead gives it a chance of occuring | `chance` must be between 0 and 1, inclusive |
+| `chanceOf(FoodEffect effect, double chance)` | Takes another `FoodEffect` and instead gives it only a chance of occuring | `chance` must be between 0 and 1, inclusive |
 | `heal(int health)` | Heals the player | Health healed over the max health is discarded. `health` must be >= 1 |
 | `positivePotionEffect(PotionEffectType type, int durationSeconds, ...)` | Gives the player the specified effect. | There isn't a restriction on the type of the effect, but it will be coloured blue in the lore. There are other methods that also specify the amplifier, particles, etc. which are pretty straightforward |
 | `negativePotionEffect(PotionEffectType type, int durationSeconds)` | Gives the player the specified effect | Same as above, but with red text in the lore |
