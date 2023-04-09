@@ -24,7 +24,7 @@ Adding Gastronomicon:
 </dependency>
 ```
 
-Replace `VERSION` with the necessary version. The API changelog below will be update as new features get added.
+Replace `VERSION` with the necessary version. The API changelog below will be updated as new features get added.
 
 |Version|Description|
 |:--|:--|
