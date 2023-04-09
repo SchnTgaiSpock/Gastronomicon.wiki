@@ -1,6 +1,6 @@
 ## Crafting
 
-Gastronomicon recipes are crafted using ingredients, tools, and a container. See [Crafting](Crafting.md) for more information.
+Gastronomicon recipes are crafted using ingredients, tools, and a container. See [Crafting](Crafting) for more information.
 
 ## Chef's Profile
 
