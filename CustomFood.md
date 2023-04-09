@@ -27,7 +27,7 @@ Full documentation:
 | `type(GastroRecipeType type)` | Sets the recipe type of its recipe | Must be set when building / registering |
 | `item(SlimefunItemStack itemStack)` | Sets the itemstack | Must be set when building / registering |
 | `ingredients(ItemStack... ingredients)` | Sets the ingredients (3x3 grid) of the recipe | Must be set when building / registering. |
-| `ingredients(RecipeComponent<?>... ingredients)` | Same as above.See [Recipes](Recipes.md) for more information on `RecipeComponent`. | '' |
+| `ingredients(RecipeComponent<?>... ingredients)` | Same as above. See [Recipes](Recipes.md) for more information on `RecipeComponent`. | '' |
 | `ingredients(Object... ingredients)` | Same as above. This method facilitates mixing group recipe components with simple itemstacks. Allowed types are `ItemStack`, `RecipeComponent<?>`, `Material`, and `String` (treated as a `SlimefunItem` id). All other types are treated as null/air | '' |
 | `container(ItemStack container)` | Sets the container of the recipe | Defaults to null/air if unset |
 | `container(RecipeComponent<?> container)` | Same as above | '' |
@@ -41,7 +41,7 @@ Full documentation:
 
 A `GastroFood` is similar to a `SimpleGastroFood` except that it uses a `FoodItemStack` instead of a `SlimefunItemStack`, and it has a perfect version. Addons do not have to worry about setting up perfect food.
 
-The `GastroFood` has a builder, `GastroFoodBuilder` which mostly has the same methods as `SimpleGastroFood`, except for a few differences:
+The `GastroFood` has a builder, `GastroFoodBuilder` which mostly has the same methods as `SimpleGastroFoodBuilder`, except for a few differences:
 
 | Method | Description | Notes / Requirements |
 |:--|:--|:--|
@@ -87,7 +87,7 @@ A `FoodEffect` is composed of a callback function (to be called when the player 
 
 | Method | Description | Notes / Requirements |
 |:--|:--|:--|
-| `chanceOf(FoodEffect effect, double chance)` | Takes another `FoodEffect` and gives it a chance of occuring | `chance` must be between 0 and 1, inclusive |
+| `chanceOf(FoodEffect effect, double chance)` | Takes another `FoodEffect` and instead gives it a chance of occuring | `chance` must be between 0 and 1, inclusive |
 | `heal(int health)` | Heals the player | Health healed over the max health is discarded. `health` must be >= 1 |
 | `positivePotionEffect(PotionEffectType type, int durationSeconds, ...)` | Gives the player the specified effect. | There isn't a restriction on the type of the effect, but it will be coloured blue in the lore. There are other methods that also specify the amplifier, particles, etc. which are pretty straightforward |
 | `negativePotionEffect(PotionEffectType type, int durationSeconds)` | Gives the player the specified effect | Same as above, but with red text in the lore |
