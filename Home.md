@@ -1,4 +1,15 @@
-Welcome to the Gastronomicon wiki! Please see the right sidebar for relevant pages.
+Welcome to the Gastronomicon wiki!
+
+## Gameplay Pages
+
+- [Gathering Resources](ResourceGathering.md)
+- [Crafting](Crafting.md)
+
+## API Documentation
+
+- [Adding Custom Food](CustomFood.md)
+- [Recipe API](Recipes.md)
+- [Custom Events](Events.md)
 
 ## Important Links
 
