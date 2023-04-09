@@ -102,5 +102,5 @@ A `FoodEffect` is composed of a callback function (to be called when the player 
 | `air(int amount)` | Refills the player's air | - |
 | `warm(int amount)` | Reduces the players freeze ticks | Freeze ticks go from 0-140 |
 | `teleport(int radius)` | Teleports the player randomly within the specified radius | Radius is bounded to 10 for performance reasons |
-| `move(Vector velocity, String description)` | Adds `velocity` to the player's current velocity | This is `bukkit.util.Velocity`, not `java.util.Velocity`. Note that a description is not automatically generated and is explicitly required |
+| `move(Vector velocity, String description)` | Adds `velocity` to the player's current velocity | This is `bukkit.util.Vector`, not `java.util.Vector`. Note that a description is not automatically generated and is explicitly required |
 | `extinguish()` | Extinguishes the player | - |
