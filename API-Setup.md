@@ -26,8 +26,9 @@ Adding Gastronomicon:
 
 Replace `VERSION` with the necessary version. The API changelog below will be updated as new features get added.
 
-|Version|Description|
+|Version|Changes|
 |:--|:--|
+|v1.0.0|Some classes were moved around to more suitable subfolders. This won't change from now on.|
 |v0.1.0|Initial API Release|
 
 ## Up next
