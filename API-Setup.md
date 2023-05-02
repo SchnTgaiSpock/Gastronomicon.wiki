@@ -28,6 +28,7 @@ Replace `VERSION` with the necessary version. The API changelog below will be up
 
 |Version|Changes|
 |:--|:--|
+|v1.0.1|`GastroRecipeType.REFRIDGERATOR` was changed to `GastroRecipeType.REFRIGERATOR` (oops)|
 |v1.0.0|Some classes were moved around to more suitable subfolders. This won't change from now on.|
 |v0.1.0|Initial API Release|
 
