@@ -19,6 +19,8 @@ new SimpleGastroFoodBuilder()
     .register(Gastronomicon.getInstance());
 ```
 
+You should replace `Gastronomicon.getInstance()` with your own plugin instance.
+
 Full documentation:
 
 | Method | Description | Notes / Requirements |
@@ -33,7 +35,7 @@ Full documentation:
 | `container(RecipeComponent<?> container)` | Same as above | '' |
 | `tools(ItemStack... items)` | Sets the tools of the recipe | Defaults to none if unset |
 | `amount(int amount)` | Sets the amount crafted by the recipe | Defaults to 1 if unset |
-| `temperature(Temperature temperature)` | Sets the temperature of the recipe | **This should only be set on `Multi-Stove` recipes.** Defaults to `Temperature.MEDIUM` if unset |
+| `temperature(Temperature temperature)` | Sets the temperature of the recipe | **This should only be set on `GastroRecipeType.MULTI_STOVE` recipes.** Defaults to `Temperature.MEDIUM` if unset |
 | `build()` | Returns an initialized `SimpleGastroFood` | - |
 | `register(SlimefunAddon addon)` | Builds the `SimpleGastroFood` and registers it using the given addon | - |
 
@@ -45,9 +47,10 @@ The `GastroFood` has a builder, `GastroFoodBuilder` which mostly has the same me
 
 | Method | Description | Notes / Requirements |
 |:--|:--|:--|
-| `research(Research research)` | Sets the required research of this recipe. Set to null for no research | Defaults to `GastroResearch.`**`FOOD`** |
-| `item(`**`FoodItemStack`** `itemStack)` | Sets the itemstack | Must be set when building / registering |
+| `research(Research research)` | Sets the required research of this recipe. Set to null for no research | Defaults to **`GastroResearch.FOOD`** |
+| **`item(FoodItemStack itemStack)`** | Sets the **`FoodItemStack`** used as a base itemstack | Must be set when building / registering |
 | `build()` | Returns an initialized **`GastroFood`** | - |
+| `register(SlimefunAddon addon)` | Builds the **`GastroFood`** and registers it using the given addon | - |
 
 The `FoodItemStack` also has a builder, `FoodItemStackBuilder`, which makes setting hunger and effects easier.
 
@@ -87,7 +90,7 @@ A `FoodEffect` is composed of a callback function (to be called when the player 
 
 | Method | Description | Notes / Requirements |
 |:--|:--|:--|
-| `chanceOf(FoodEffect effect, double chance)` | Takes another `FoodEffect` and instead gives it a chance of occuring | `chance` must be between 0 and 1, inclusive |
+| `chanceOf(FoodEffect effect, double chance)` | Takes another `FoodEffect` and instead gives it only a chance of occuring | `chance` must be between 0 and 1, inclusive |
 | `heal(int health)` | Heals the player | Health healed over the max health is discarded. `health` must be >= 1 |
 | `positivePotionEffect(PotionEffectType type, int durationSeconds, ...)` | Gives the player the specified effect. | There isn't a restriction on the type of the effect, but it will be coloured blue in the lore. There are other methods that also specify the amplifier, particles, etc. which are pretty straightforward |
 | `negativePotionEffect(PotionEffectType type, int durationSeconds)` | Gives the player the specified effect | Same as above, but with red text in the lore |
@@ -99,5 +102,5 @@ A `FoodEffect` is composed of a callback function (to be called when the player 
 | `air(int amount)` | Refills the player's air | - |
 | `warm(int amount)` | Reduces the players freeze ticks | Freeze ticks go from 0-140 |
 | `teleport(int radius)` | Teleports the player randomly within the specified radius | Radius is bounded to 10 for performance reasons |
-| `move(Vector velocity, String description)` | Adds `velocity` to the player's current velocity | This is `bukkit.util.Velocity`, not `java.util.Velocity`. Note that a description is not automatically generated and is explicitly required |
+| `move(Vector velocity, String description)` | Adds `velocity` to the player's current velocity | This is `bukkit.util.Vector`, not `java.util.Vector`. Note that a description is not automatically generated and is explicitly required |
 | `extinguish()` | Extinguishes the player | - |
