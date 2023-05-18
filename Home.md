@@ -1,6 +1,6 @@
 Welcome to the Gastronomicon wiki!
 
-## Gameplay Pages
+## Basics
 
 - [Gathering Resources](Resource-Gathering)
 - [Crafting](Crafting)
