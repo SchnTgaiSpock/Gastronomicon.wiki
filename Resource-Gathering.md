@@ -6,7 +6,7 @@ The following table lists ingredients and their sources
 
 | Item(s) | Source(s) | Notes |
 |:--|:--|:--|
-| Cassava, Lentils, Cumin Seeds, Honeydew Melon Seeds | Grass | Found in dry or temperate climates |
+| Cassava, Lentils, Cumin Seeds, Honeydew Melon Seeds, Sorghum Seeds | Grass | Found in dry or temperate climates |
 | Rice, Soybeans, Barley Seeds, Bok Choy Seeds, Cucumber Seeds, Basil Seeds, Spinach Seeds, Mint Seeds, Chili Pepper Seeds, Parsley Seeds, Peanuts, Beans, Asparagus Seeds, Green Onion Seeds, Cauliflower Seeds, Avocado Pit, Turmeric, Red Beans, Cantaloupe Seeds, Sesame Seeds, Banana Sapling, Vanilla Plant | Grass | Found in temperate climates only |
 | Oats, Turnip Seeds, Lychee Sapling | Grass | Found in temperate or cold climates |
 | Rye Seeds | Grass | Found in temperate, cold, or snowy climates |
