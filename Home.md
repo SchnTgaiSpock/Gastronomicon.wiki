@@ -14,6 +14,6 @@ Welcome to the Gastronomicon wiki!
 
 ## Important Links
 
-Download: TBA when released \
+Download: <https://thebusybiscuit.github.io/builds/SchnTgaiSpock/Gastronomicon/master/> \
 Bug Tracker: <https://github.com/SchnTgaiSpock/Gastronomicon/issues> \
 Todo List: <https://github.com/users/SchnTgaiSpock/projects/1>
